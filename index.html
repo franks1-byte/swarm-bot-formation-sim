@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swarm Bot Formation Controller</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="card top">
+        <div><span class="eyebrow">Robotics & Embedded</span><h1>Swarm Bot Formation Controller</h1><div class="muted">Reynolds-style multi-robot cohesion/separation formation simulator with ESP-NOW MicroPython broadcast sketch.</div></div>
+      </header>
+      <div class="grid">
+          <section class="card"><h2>Live Robotics Kinematics &amp; Control Simulator</h2>
+            <div class="row" style="margin-bottom:10px;">
+              <label>Gain Kp <input id="p-kp" type="range" min="1" max="50" value="18" /></label>
+              <label>Target X <input id="p-tx" type="number" value="120" style="width:80px;" /></label>
+              <label>Target Y <input id="p-ty" type="number" value="80" style="width:80px;" /></label>
+              <button id="run-btn" type="button">Step Solver</button>
+            </div>
+            <canvas id="robo-canvas" width="560" height="300"></canvas>
+            <div id="robo-out" class="muted" style="margin-top:8px;"></div>
+          </section>
+          <section class="card"><h2>Starter Firmware Sketch</h2>
+            <pre id="sketch" class="code"></pre>
+          </section>
+        </div>
+    </div>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

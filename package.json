@@ -1,0 +1,12 @@
+{
+  "name": "swarm-bot-formation-sim",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reynolds-style multi-robot cohesion/separation formation simulator with ESP-NOW MicroPython broadcast sketch.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node -e \"import('node:fs').then(fs=>{for(const f of ['index.html','styles.css','vercel.json','src/main.js','src/engine.js']) if(!fs.existsSync(f)) process.exit(1); console.log('Verified swarm-bot-formation-sim');})\"",
+    "dev": "npx serve ."
+  }
+}
